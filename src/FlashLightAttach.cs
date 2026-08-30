@@ -18,6 +18,8 @@ namespace FlashLight
     {
         public static Light2D player_light;
 
+        
+
         public static void Postfix(CreatureAnimation __instance, Transform rootMotionBone)
         {
             // Guard check: Ensure this animation component belongs to the player
@@ -30,6 +32,10 @@ namespace FlashLight
             if (rootMotionBone != null)
             {
                 player_light = FlashlightBuilder.AttachFlashlight(rootMotionBone);
+                if (Plugin.Config.FlashlightOffByDefault)
+                {
+                    CreatureAnimation_ConfigureBones_Patch.player_light.enabled = false;
+                }
             }
         }
     }

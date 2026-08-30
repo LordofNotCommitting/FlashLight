@@ -64,6 +64,7 @@ namespace FlashLight
 
         public bool EnableClickSound { get; set; } = true;
 
+        public bool FlashlightOffByDefault { get; set; } = false;
 
 
         public void Save(string configPath)
