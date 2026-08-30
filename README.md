@@ -2,9 +2,9 @@ Some places are dark, and this game have good lighting sometimes.
 So I decided to add a flashlight.
 
 Flashlight has no impact on gameplay other than you being able to see things. Enemies for instance will not react to this.
-**By default, flashlight key is toggled by "G". Can be changed via MCM menu.
+**By default, flashlight key is toggled by "G". Can be changed via MCM menu.**
 
-Need to restart the game after MCM config setup for this mod to take effect**
+**Need to restart the game after MCM config setup for this mod to take effect**
 
 Because how light doesn't interact with certain objects like enemies or smoke, there isn't much we can do about it since I am not going to remake entire lighting system for the mod.
 
