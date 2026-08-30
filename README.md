@@ -8,4 +8,9 @@ Flashlight has no impact on gameplay other than you being able to see things. En
 
 Because how light doesn't interact with certain objects like enemies or smoke, there isn't much we can do about it since I am not going to remake entire lighting system for the mod.
 
+Changelog:
+
+v1.01:
+Added "Off by default" Option.
+
 Thank you Redspy for letting me use the MCM config for keybind dropdown.
