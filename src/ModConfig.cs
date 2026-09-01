@@ -50,7 +50,6 @@ namespace FlashLight
         public static float[] Light_Outer_Radius_Array = new float[] { 3.3f, 0.1f, 10f };
         public static float[] Light_Intensity_Array = new float[] { 1.0f, 0.1f, 4f };
 
-        [JsonIgnore]
         public float Light_Inner_Angle { get; set; } = (float)Light_Inner_Angle_Array[0];
         public float Light_Outer_Angle { get; set; } = (float)Light_Outer_Angle_Array[0];
         public float Light_Inner_Radius { get; set; } = (float)Light_Inner_Radius_Array[0];
