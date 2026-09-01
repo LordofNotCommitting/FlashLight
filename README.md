@@ -10,6 +10,9 @@ Because how light doesn't interact with certain objects like enemies or smoke, t
 
 Changelog:
 
+v1.02:
+Made stupid mistake that made inner cone value not changable on MCM menu. now you can change it.
+
 v1.01:
 Added "Off by default" Option.
 
