@@ -10,19 +10,22 @@ using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
+using UnityEngine;
+using HarmonyLib;
+using MGSC;
+
 namespace FlashLight
 {
-
     [HarmonyPatch(typeof(CreatureAnimation), nameof(CreatureAnimation.ConfigureBones))]
     public static class CreatureAnimation_ConfigureBones_Patch
     {
         public static Light2D player_light;
 
-        
+        // Cache RaidMetadata reference directly
+        public static RaidMetadata cachedRaidMetadata;
 
         public static void Postfix(CreatureAnimation __instance, Transform rootMotionBone)
         {
-            // Guard check: Ensure this animation component belongs to the player
             if (__instance.GetComponentInParent<Player>() == null &&
                 !__instance.gameObject.name.Contains("Player"))
             {
@@ -31,11 +34,25 @@ namespace FlashLight
 
             if (rootMotionBone != null)
             {
-                player_light = FlashlightBuilder.AttachFlashlight(rootMotionBone);
-                if (Plugin.Config.FlashlightOffByDefault)
+                if (player_light == null || player_light.gameObject == null)
                 {
-                    CreatureAnimation_ConfigureBones_Patch.player_light.enabled = false;
+                    player_light = FlashlightBuilder.AttachFlashlight(rootMotionBone);
                 }
+
+                if (Plugin.Config.FlashlightOffByDefault && player_light != null)
+                {
+                    player_light.enabled = false;
+                }
+                CacheRaidMetadata();
+                FlashlightQuasiFlickerUpdatePatch.in_hell_check = true;
+            }
+        }
+
+        public static void CacheRaidMetadata()
+        {
+            if (StateManager.ActiveState != null)
+            {
+                cachedRaidMetadata = StateManager.ActiveState.Get<RaidMetadata>();
             }
         }
     }

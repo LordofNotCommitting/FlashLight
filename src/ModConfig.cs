@@ -65,6 +65,8 @@ namespace FlashLight
 
         public bool FlashlightOffByDefault { get; set; } = false;
 
+        public bool QuasimorphosisEffect { get; set; } = false;
+
 
         public void Save(string configPath)
         {

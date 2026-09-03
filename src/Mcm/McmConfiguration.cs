@@ -41,7 +41,20 @@ namespace FlashLight.Mcm
                     "Enable to hear Click sound when Flashlight Toggles",
                     "Enable Click Sound"
                 ),
-                
+
+                CreateConfigProperty(nameof(ModConfig.FlashlightOffByDefault),
+                    "Enable it to turn it off by default",
+                    "Off by default"
+                ),
+
+
+
+                CreateConfigProperty(nameof(ModConfig.QuasimorphosisEffect),
+                    "Enable Quasimorphosis to effect your flashlight.",
+                    "Enable Quasimorphosis Effect",
+                    "Quasimorphosis Effect"
+                ),
+
 
                 CreateConfigProperty<float>(
                     nameof(ModConfig.Light_Inner_Angle),
@@ -87,6 +100,10 @@ namespace FlashLight.Mcm
                     ModConfig.Light_Intensity_Array[2],
                     "Light Settings"
                 ),
+
+
+
+                
 
 
     }, OnSave);

@@ -24,17 +24,17 @@ namespace FlashLight
     public static class AudioHandler
     {
 
-        public static bool hasRun = false;
-        public static AudioClip temp_audio;
+        public static bool hasRun_Click = false;
+        public static AudioClip temp_click_audio;
         public static AudioClip loadClickSound()
         {
             //Plugin.Logger.Log("proccing?");
-            if (!hasRun)
+            if (!hasRun_Click)
             {
                 string assemblyPath = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-                temp_audio = LoadWAV(Path.Combine(assemblyPath, "flashlight_toggle.wav"));
+                temp_click_audio = LoadWAV(Path.Combine(assemblyPath, "flashlight_toggle.wav"));
             }
-            return temp_audio;
+            return temp_click_audio;
         }
 
         private static AudioClip LoadWAV(string expected_filepath)
