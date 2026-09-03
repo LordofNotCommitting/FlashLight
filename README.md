@@ -10,6 +10,9 @@ Because how light doesn't interact with certain objects like enemies or smoke, t
 
 Changelog:
 
+v1.1:
+Now have option to let stages of Quasimorphosis influence the flashlight. Off by Default. Can be enabled on MCM.
+
 v1.02:
 Made stupid mistake that made inner cone value not changable on MCM menu. now you can change it.
 
