@@ -10,13 +10,20 @@ Because how light doesn't interact with certain objects like enemies or smoke, t
 
 Changelog:
 
+v1.11:
+
+Ditch usage of ticking time bomb that is State.Resolve function.
+
 v1.1:
+
 Now have option to let stages of Quasimorphosis influence the flashlight. Off by Default. Can be enabled on MCM.
 
 v1.02:
+
 Made stupid mistake that made inner cone value not changable on MCM menu. now you can change it.
 
 v1.01:
+
 Added "Off by default" Option.
 
 Thank you Redspy for letting me use the MCM config for keybind dropdown.
