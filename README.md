@@ -10,6 +10,10 @@ Because how light doesn't interact with certain objects like enemies or smoke, t
 
 Changelog:
 
+v1.12:
+
+Mod was broken for 1.1. Now fixed.
+
 v1.11:
 
 Ditch usage of ticking time bomb that is State.Resolve function.
